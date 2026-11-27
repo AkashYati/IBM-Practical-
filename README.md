@@ -1,7 +1,7 @@
 # 🛡️ Cybersecurity Intrusion Detection using Machine Learning
 
-**Student:** Abhashya Shukla     
-**Roll No.:** UU252010337  
+**Student:** Akash Yati
+**Roll No.:** UU252010107 
 **Course:** BCA (AI Analyst), in collaboration with IBM  
 **Guide:** Hritik Nayak  
 **University:** United University, Prayagraj  
@@ -82,4 +82,4 @@ Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook
 ```
 
 ## 👤 Author
-**Abhashya Shukla**
+**Akash Yati**
